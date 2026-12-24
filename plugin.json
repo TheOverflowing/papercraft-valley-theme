@@ -1,0 +1,13 @@
+{
+  "name": "papercraft-valley",
+  "displayName": "Papercraft Valley",
+  "description": "Layered papercraft castle valley theme pair: warm cotton-paper Light mode and sleek charcoal-black Dark mode, with animated vector Home wallpapers and subtle mountain-mist Chat backgrounds.",
+  "version": "1.0.0",
+  "author": {
+    "name": "TheOverflow",
+    "url": "https://github.com/TheOverflowing"
+  },
+  "homepage": "https://github.com/TheOverflowing/papercraft-valley-theme",
+  "repository": "https://github.com/TheOverflowing/papercraft-valley-theme",
+  "logo": "assets/logo.svg"
+}

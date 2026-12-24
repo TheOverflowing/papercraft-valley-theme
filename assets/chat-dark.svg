@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style><![CDATA[
+      @keyframes starBreathA {
+        0%, 100% { opacity: 0.16; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes starBreathB {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.34; }
+      }
+      @keyframes cloudWhisperL {
+        0%, 100% { transform: translateX(-18px); }
+        50% { transform: translateX(18px); }
+      }
+      @keyframes cloudWhisperR {
+        0%, 100% { transform: translateX(18px); }
+        50% { transform: translateX(-18px); }
+      }
+      .sa { animation: starBreathA 8.5s ease-in-out infinite; }
+      .sb { animation: starBreathB 11s ease-in-out 2.5s infinite; }
+      .cw-l { animation: cloudWhisperL 96s ease-in-out -14s infinite; }
+      .cw-r { animation: cloudWhisperR 108s ease-in-out -38s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .sa, .sb, .cw-l, .cw-r { animation: none; }
+      }
+    ]]></style>
+
+    <!-- Subtle top atmospheric skylight glow matching Misty Sky Blue accent -->
+    <radialGradient id="chatTopGlowD" cx="0.5" cy="0" r="0.58">
+      <stop offset="0%" stop-color="#7EB4D6" stop-opacity="0.085" />
+      <stop offset="48%" stop-color="#7EB4D6" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#121315" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Pure charcoal paper-cut gradients for bottom mountain silhouettes -->
+    <linearGradient id="chatMtnBackD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22252C" />
+      <stop offset="100%" stop-color="#16181C" />
+    </linearGradient>
+    <linearGradient id="chatMtnMidD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C1E24" />
+      <stop offset="100%" stop-color="#141518" />
+    </linearGradient>
+    <linearGradient id="chatHillFrontD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#181A1F" />
+      <stop offset="100%" stop-color="#121315" />
+    </linearGradient>
+    <linearGradient id="chatBottomFadeD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121315" stop-opacity="0" />
+      <stop offset="100%" stop-color="#121315" stop-opacity="0.55" />
+    </linearGradient>
+
+    <filter id="chatPaperShadowD" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="-3" stdDeviation="6" flood-color="#000000" flood-opacity="0.34" />
+    </filter>
+  </defs>
+
+  <!-- Base transparent/charcoal canvas -->
+  <rect width="1600" height="1000" fill="#121315" />
+
+  <!-- Top Atmospheric Mist Glow -->
+  <rect width="1600" height="520" fill="url(#chatTopGlowD)" />
+
+  <!-- Whisper-soft Stars near Upper Edge (visible in both wide and narrow windows) -->
+  <g fill="#ECECE8">
+    <circle class="sa" cx="145" cy="68" r="1.5" />
+    <circle class="sb" cx="290" cy="44" r="1.2" />
+    <circle class="sa" cx="468" cy="82" r="1.4" />
+    <circle class="sb" cx="612" cy="46" r="1.6" />
+    <circle class="sa" cx="764" cy="66" r="1.3" />
+    <circle class="sb" cx="888" cy="38" r="1.5" />
+    <circle class="sa" cx="1018" cy="74" r="1.4" />
+    <circle class="sb" cx="1165" cy="52" r="1.2" />
+    <circle class="sa" cx="1320" cy="78" r="1.5" />
+    <circle class="sb" cx="1470" cy="56" r="1.3" />
+  </g>
+
+  <!-- Ultra-faint High Cloud Wisps (far top edges, never enter reading body) -->
+  <g class="cw-l" opacity="0.28">
+    <path d="M 110,124 Q 140,98 182,104 Q 214,76 264,88 Q 298,84 322,110 Q 348,112 362,124 Z" fill="#23262D" />
+  </g>
+  <g class="cw-r" opacity="0.26">
+    <path d="M 1210,136 Q 1244,108 1288,114 Q 1326,82 1384,96 Q 1420,92 1446,118 Q 1474,120 1488,136 Z" fill="#23262D" />
+  </g>
+
+  <!-- Bottom Distant Folded Papercraft Mountain Silhouettes (calm, low-contrast) -->
+  <!-- Far Flank Alpine Peaks -->
+  <g filter="url(#chatPaperShadowD)" opacity="0.88">
+    <!-- Left peak + subtle origami sunlit facet -->
+    <path d="M -40,920 L 185,738 L 415,872 L 580,930 L 580,1020 L -40,1020 Z" fill="url(#chatMtnBackD)" />
+    <path d="M -40,920 L 185,738 L 154,870 L -40,955 Z" fill="#292D36" opacity="0.58" />
+
+    <!-- Right peak + subtle origami sunlit facet -->
+    <path d="M 1010,930 L 1225,856 L 1405,720 L 1640,895 L 1640,1020 L 1010,1020 Z" fill="url(#chatMtnBackD)" />
+    <path d="M 1225,856 L 1405,720 L 1372,866 L 1140,948 Z" fill="#282C35" opacity="0.55" />
+  </g>
+
+  <!-- Mid-range Distant Valley Ridges (spans center too so narrow portrait stays graceful) -->
+  <g filter="url(#chatPaperShadowD)" opacity="0.92">
+    <path d="M -40,868 Q 140,824 328,874 Q 485,914 645,876 Q 795,844 955,882 Q 1125,918 1288,864 Q 1460,812 1640,858 L 1640,1020 L -40,1020 Z" fill="url(#chatMtnMidD)" />
+    <!-- Subtle pine tree silhouettes tucked into far left/right valleys -->
+    <g fill="#23272F" opacity="0.72">
+      <polygon points="104,904 114,846 124,904" />
+      <polygon points="128,908 136,862 144,908" />
+      <polygon points="1456,896 1466,834 1476,896" />
+      <polygon points="1480,900 1488,852 1496,900" />
+    </g>
+  </g>
+
+  <!-- Softest Foreground Mist Hillock Layer -->
+  <g filter="url(#chatPaperShadowD)">
+    <path d="M -40,928 Q 220,886 520,926 Q 800,956 1090,920 Q 1380,884 1640,922 L 1640,1020 L -40,1020 Z" fill="url(#chatHillFrontD)" />
+  </g>
+
+  <!-- Gentle Bottom Veil -->
+  <rect x="0" y="880" width="1600" height="120" fill="url(#chatBottomFadeD)" />
+</svg>

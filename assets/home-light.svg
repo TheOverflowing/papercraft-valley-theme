@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style><![CDATA[
+      @keyframes craneFloat {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50% { transform: translate(3px, -7px) rotate(-1.2deg); }
+      }
+      @keyframes craneShadowPulse {
+        0%, 100% { transform: scale(1); opacity: 0.16; }
+        50% { transform: scale(0.92); opacity: 0.10; }
+      }
+      @keyframes flagWave {
+        0%, 100% { transform: scaleX(1) skewY(0deg); }
+        50% { transform: scaleX(0.84) skewY(3.5deg); }
+      }
+      @keyframes cloudHeroL {
+        0%, 100% { transform: translate(-24px, 0.5px); }
+        50% { transform: translate(22px, -1.5px); }
+      }
+      @keyframes cloudHeroR {
+        0%, 100% { transform: translate(24px, -1px); }
+        50% { transform: translate(-20px, 1px); }
+      }
+      @keyframes cloudFrontR {
+        0%, 100% { transform: translate(-26px, 0px); }
+        50% { transform: translate(20px, -1.5px); }
+      }
+      @keyframes cloudBankL {
+        0%, 100% { transform: translate(-14px, 0px); }
+        50% { transform: translate(18px, -1px); }
+      }
+      @keyframes cloudBankR {
+        0%, 100% { transform: translate(16px, 0px); }
+        50% { transform: translate(-20px, -1px); }
+      }
+      .crane-float {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: craneFloat 6.2s ease-in-out infinite;
+      }
+      .crane-shadow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: craneShadowPulse 6.2s ease-in-out infinite;
+      }
+      .flag-main {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: flagWave 2.9s ease-in-out infinite;
+      }
+      .flag-sec {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: flagWave 3.4s ease-in-out 0.6s infinite;
+      }
+      .cloud-hero-l { animation: cloudHeroL 58s ease-in-out -10s infinite; }
+      .cloud-hero-r { animation: cloudHeroR 66s ease-in-out -22s infinite; }
+      .cloud-front-r { animation: cloudFrontR 74s ease-in-out -34s infinite; }
+      .cloud-bank-l { animation: cloudBankL 92s ease-in-out -18s infinite; }
+      .cloud-bank-r { animation: cloudBankR 104s ease-in-out -48s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .crane-float, .crane-shadow, .flag-main, .flag-sec,
+        .cloud-hero-l, .cloud-hero-r, .cloud-front-r, .cloud-bank-l, .cloud-bank-r {
+          animation: none;
+        }
+      }
+    ]]></style>
+
+    <linearGradient id="skyGrad" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#C5D7D2" />
+      <stop offset="28%" stop-color="#B8CEC8" />
+      <stop offset="56%" stop-color="#DCE5DF" />
+      <stop offset="82%" stop-color="#ECEBE1" />
+      <stop offset="100%" stop-color="#F4F2EB" />
+    </linearGradient>
+
+    <radialGradient id="sunGrad" cx="0.38" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#F5DF8B" />
+      <stop offset="70%" stop-color="#EDCE6B" />
+      <stop offset="100%" stop-color="#E3BE57" />
+    </radialGradient>
+
+    <linearGradient id="mtnBackL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9CC0AC" />
+      <stop offset="100%" stop-color="#84AA98" />
+    </linearGradient>
+    <linearGradient id="mtnBackR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94B8A5" />
+      <stop offset="100%" stop-color="#769E8D" />
+    </linearGradient>
+    <linearGradient id="mtnMidL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6F9887" />
+      <stop offset="100%" stop-color="#588071" />
+    </linearGradient>
+    <linearGradient id="mtnMidR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#658E7E" />
+      <stop offset="100%" stop-color="#4F7668" />
+    </linearGradient>
+    <linearGradient id="terraBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C47C69" />
+      <stop offset="100%" stop-color="#B56E5D" />
+    </linearGradient>
+    <linearGradient id="terraFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D89D88" />
+      <stop offset="100%" stop-color="#C98D7A" />
+    </linearGradient>
+    <linearGradient id="valleyBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C6D1BC" />
+      <stop offset="50%" stop-color="#D6DEC9" />
+      <stop offset="100%" stop-color="#EAECE2" />
+    </linearGradient>
+    <linearGradient id="meadowBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8C6AC" />
+      <stop offset="100%" stop-color="#C8D3BC" />
+    </linearGradient>
+    <linearGradient id="meadowMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD6C0" />
+      <stop offset="100%" stop-color="#DAE1D0" />
+    </linearGradient>
+    <linearGradient id="meadowFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFE5D6" />
+      <stop offset="65%" stop-color="#ECECE2" />
+      <stop offset="100%" stop-color="#F4F2EB" />
+    </linearGradient>
+    <linearGradient id="riverGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#E7EAE2" />
+      <stop offset="45%" stop-color="#F8F6EF" />
+      <stop offset="100%" stop-color="#EAECE6" />
+    </linearGradient>
+    <linearGradient id="mistWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F2EB" stop-opacity="0" />
+      <stop offset="62%" stop-color="#F4F2EB" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F4F2EB" stop-opacity="0.96" />
+    </linearGradient>
+
+    <filter id="paperDepth" x="-12%" y="-12%" width="126%" height="132%">
+      <feDropShadow dx="2" dy="6" stdDeviation="6" flood-color="#223029" flood-opacity="0.17" />
+    </filter>
+    <filter id="paperSoft" x="-12%" y="-12%" width="126%" height="132%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#24312A" flood-opacity="0.14" />
+    </filter>
+    <filter id="castleShadow" x="-15%" y="-15%" width="132%" height="136%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3.5" flood-color="#292F2A" flood-opacity="0.19" />
+    </filter>
+    <filter id="craneDrop" x="-20%" y="-20%" width="145%" height="145%">
+      <feDropShadow dx="3" dy="7" stdDeviation="5" flood-color="#26312B" flood-opacity="0.22" />
+    </filter>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+  </defs>
+
+  <!-- 1. SKY -->
+  <rect width="1600" height="900" fill="url(#skyGrad)" />
+
+  <!-- 2. BACK CLOUD BANKS (parallax drift, smooth sculpted edges, generous edge bleed) -->
+  <g class="cloud-bank-l">
+    <g filter="url(#paperSoft)">
+      <path d="M -110,164 Q -30,118 28,128 Q 86,92 152,118 Q 204,114 236,162 Q 258,202 268,360 L -110,360 Z" fill="#EFECE2" />
+      <path d="M -110,208 Q -18,166 64,186 Q 134,166 196,198 Q 228,218 242,370 L -110,370 Z" fill="#E6E1D4" />
+    </g>
+  </g>
+  <g class="cloud-bank-r">
+    <g filter="url(#paperSoft)">
+      <path d="M 946,278 Q 982,222 1038,232 Q 1088,184 1154,196 Q 1214,134 1298,154 Q 1374,102 1470,142 Q 1552,118 1648,158 L 1720,174 L 1720,415 L 920,415 Q 922,318 946,278 Z" fill="#EAE6DA" />
+      <path d="M 885,346 Q 942,272 1020,282 Q 1084,236 1164,254 Q 1240,214 1326,238 Q 1475,260 1720,295 L 1720,435 L 870,435 Q 868,376 885,346 Z" fill="#F2EFE6" />
+    </g>
+  </g>
+
+  <!-- 3. PAPER SUN -->
+  <circle cx="648" cy="108" r="46" fill="url(#sunGrad)" filter="url(#paperSoft)" />
+
+  <!-- 4. FLOATING SCULPTED CUT-PAPER CLOUDS (independent buoyant drifting) -->
+  <g class="cloud-hero-l">
+    <g filter="url(#paperSoft)">
+      <path d="M 248,166 Q 266,138 296,142 Q 318,108 358,114 Q 388,68 438,88 Q 468,84 488,112 Q 518,114 532,140 Q 552,142 560,166 Z" fill="#E8E4D8" />
+      <path d="M 244,166 Q 272,144 304,148 Q 332,118 370,126 Q 400,90 442,108 Q 470,110 486,134 Q 514,136 530,156 L 542,166 Z" fill="#F6F3EB" />
+    </g>
+  </g>
+
+  <g class="cloud-hero-r">
+    <g filter="url(#paperSoft)">
+      <path d="M 904,146 Q 920,128 944,132 Q 962,108 994,116 Q 1018,86 1056,104 Q 1080,104 1094,126 Q 1114,128 1124,146 Z" fill="#EAE6DA" />
+      <path d="M 908,146 Q 930,132 954,135 Q 976,116 1006,124 Q 1028,102 1060,118 Q 1082,120 1096,138 L 1112,146 Z" fill="#F5F2EA" />
+    </g>
+  </g>
+
+  <g class="cloud-front-r">
+    <g filter="url(#paperSoft)">
+      <path d="M 1118,214 Q 1146,178 1188,184 Q 1218,128 1278,136 Q 1326,74 1396,106 Q 1442,96 1476,136 Q 1522,126 1564,162 Q 1608,148 1662,174 L 1720,188 L 1720,214 Z" fill="#F3F0E7" />
+      <path d="M 1142,214 Q 1182,188 1228,194 Q 1266,154 1324,166 Q 1368,128 1424,152 Q 1468,148 1502,178 Q 1560,168 1640,192 L 1720,206 L 1720,214 Z" fill="#E6E1D4" />
+    </g>
+  </g>
+
+  <!-- 5. DISTANT ALPINE MOUNTAINS (continuous valley span behind castle) -->
+  <g filter="url(#paperDepth)">
+    <!-- Back Left Range -->
+    <path d="M -30,362 L 244,152 L 456,330 L 820,425 L 820,560 L -30,560 Z" fill="url(#mtnBackL)" />
+    <path d="M -30,362 L 244,152 L 214,274 L 156,385 L -30,390 Z" fill="#AED0BC" opacity="0.72" />
+    <path d="M 290,415 L 468,266 L 620,378 L 830,432 L 830,560 L 290,560 Z" fill="#89B19F" />
+    <path d="M 290,415 L 468,266 L 446,356 L 370,432 Z" fill="#A1C5B3" opacity="0.65" />
+  </g>
+
+  <g filter="url(#paperDepth)">
+    <!-- Back Right Range -->
+    <path d="M 780,434 L 1094,322 L 1292,164 L 1630,356 L 1630,560 L 780,560 Z" fill="url(#mtnBackR)" />
+    <path d="M 1094,322 L 1292,164 L 1258,284 L 1182,390 L 940,440 Z" fill="#A6C8B5" opacity="0.65" />
+    <path d="M 1292,164 L 1445,254 L 1630,356 L 1630,520 L 1380,520 L 1258,284 Z" fill="#6F9786" opacity="0.55" />
+  </g>
+
+  <!-- Mid-range Left Mountain + Saddle Pines -->
+  <g filter="url(#paperDepth)">
+    <path d="M -30,382 L 228,236 L 372,334 L 474,312 L 830,445 L 830,575 L -30,575 Z" fill="url(#mtnMidL)" />
+    <path d="M -30,382 L 228,236 L 198,354 L -30,420 Z" fill="#7CA594" opacity="0.7" />
+    <g fill="#517466">
+      <polygon points="240,380 250,322 260,380" />
+      <polygon points="262,386 274,314 286,386" />
+      <polygon points="288,390 298,332 308,390" />
+      <polygon points="312,392 321,342 330,392" />
+      <polygon points="334,394 342,350 350,394" />
+    </g>
+  </g>
+
+  <!-- Mid-range Right Mountain + Saddle Pines -->
+  <g filter="url(#paperDepth)">
+    <path d="M 775,445 L 1072,326 L 1168,352 L 1262,254 L 1412,340 L 1630,398 L 1630,575 L 775,575 Z" fill="url(#mtnMidR)" />
+    <path d="M 1168,352 L 1262,254 L 1236,368 L 1065,455 Z" fill="#77A08F" opacity="0.65" />
+    <g fill="#4B6E60">
+      <polygon points="1244,386 1254,328 1264,386" />
+      <polygon points="1266,382 1277,316 1288,382" />
+      <polygon points="1290,380 1302,306 1314,380" />
+      <polygon points="1316,382 1327,322 1338,382" />
+      <polygon points="1340,388 1349,338 1358,388" />
+    </g>
+  </g>
+
+  <!-- 6. WARM TERRACOTTA / DUSTY CORAL RIDGES (organic slopes tucked smoothly behind castle hill) -->
+  <g filter="url(#paperDepth)">
+    <!-- Left Terracotta Back & Front Ridges sloping seamlessly into valley behind castle -->
+    <path d="M -30,334 Q 78,266 154,302 Q 238,342 336,368 Q 485,392 668,478 L 720,610 L -30,610 Z" fill="url(#terraBack)" />
+    <path d="M -30,378 Q 92,334 198,378 Q 328,360 476,432 Q 584,468 688,522 L 710,615 L -30,615 Z" fill="url(#terraFront)" />
+    <!-- Right Terracotta Back & Front Ridges sloping seamlessly into valley behind castle -->
+    <path d="M 920,482 Q 1085,382 1218,384 Q 1338,352 1466,296 Q 1548,284 1630,322 L 1630,610 L 895,610 Z" fill="url(#terraBack)" />
+    <path d="M 940,518 Q 1125,408 1276,422 Q 1408,372 1538,368 Q 1582,368 1630,384 L 1630,615 L 915,615 Z" fill="url(#terraFront)" />
+  </g>
+
+  <!-- Full-width Soft Misty Cream Fog Band behind Foreground Hills -->
+  <g filter="url(#paperSoft)" opacity="0.82">
+    <path d="M -30,455 Q 72,412 162,434 Q 252,402 356,434 Q 465,424 585,478 Q 705,495 800,488 Q 925,482 1045,468 Q 1165,436 1285,456 Q 1392,422 1495,448 Q 1564,432 1630,458 L 1630,620 L -30,620 Z" fill="#EFE7DF" />
+  </g>
+
+  <!-- 7. CENTERPIECE FAIRY-TALE PAPERCRAFT CASTLE -->
+  <g id="castle" filter="url(#castleShadow)">
+    <!-- Back Tallest Central Bell Tower -->
+    <rect x="814" y="196" width="19" height="184" fill="#F5F2EA" />
+    <rect x="833" y="196" width="17" height="184" fill="#DFD9CB" />
+    <rect x="811" y="193" width="42" height="6" rx="1.5" fill="#EBE6D9" />
+    <polygon points="811,194 832,126 832,194" fill="#CE574A" />
+    <polygon points="832,126 853,194 832,194" fill="#B24337" />
+    <line x1="832" y1="128" x2="832" y2="104" stroke="#8C4A42" stroke-width="2" stroke-linecap="round" />
+    <path class="flag-main" d="M 832,105 L 862,111.5 L 854,116 L 861,120.5 L 832,119 Z" fill="#C44C40" />
+    <rect x="827" y="218" width="6" height="14" rx="3" fill="#5D554B" />
+    <rect x="827" y="246" width="6" height="12" rx="3" fill="#5D554B" />
+
+    <!-- Left High Spire Tower -->
+    <rect x="746" y="244" width="16" height="140" fill="#F6F3EB" />
+    <rect x="762" y="244" width="14" height="140" fill="#E1DBCD" />
+    <rect x="744" y="241" width="34" height="5" rx="1.2" fill="#ECE7DB" />
+    <polygon points="743,242 761,182 761,242" fill="#CC5649" />
+    <polygon points="761,182 779,242 761,242" fill="#B14237" />
+    <line x1="761" y1="184" x2="761" y2="165" stroke="#8C4A42" stroke-width="1.8" stroke-linecap="round" />
+    <path class="flag-sec" d="M 761,166 L 785,171.5 L 779,175 L 784,178.5 L 761,177.5 Z" fill="#C44C40" />
+    <rect x="757" y="264" width="5.5" height="12" rx="2.75" fill="#5D554B" />
+    <rect x="757" y="294" width="5.5" height="11" rx="2.75" fill="#5D554B" />
+
+    <!-- Right Medium Spire Tower -->
+    <rect x="854" y="254" width="13" height="130" fill="#F2EFE6" />
+    <rect x="867" y="254" width="11" height="130" fill="#DCD6C7" />
+    <rect x="852" y="251" width="28" height="4.5" rx="1" fill="#E8E3D6" />
+    <polygon points="851,252 866,202 866,252" fill="#C95447" />
+    <polygon points="866,202 881,252 866,252" fill="#AF4136" />
+    <rect x="862" y="272" width="5" height="11" rx="2.5" fill="#5D554B" />
+
+    <!-- Left-Mid & Right Pitched Annexes -->
+    <rect x="724" y="318" width="26" height="68" fill="#EFEBE1" />
+    <polygon points="721,320 737,298 753,320" fill="#BD4A3E" />
+    <rect x="874" y="310" width="28" height="76" fill="#F0ECE2" />
+    <rect x="891" y="310" width="11" height="76" fill="#DDD7C8" />
+    <polygon points="871,312 888,288 905,312" fill="#C24E42" />
+    <rect x="881" y="326" width="4.5" height="10" rx="2.2" fill="#5D554B" />
+    <rect x="890" y="326" width="4.5" height="10" rx="2.2" fill="#5D554B" />
+
+    <!-- Central Gabled Palace Keep -->
+    <polygon points="770,276 800,228 830,276 830,388 770,388" fill="#F8F5EE" />
+    <polygon points="800,228 830,276 830,388 818,388 818,274" fill="#E6E1D4" opacity="0.7" />
+    <polygon points="764,278 800,220 836,278 828,280 800,234 772,280" fill="#C44F43" />
+    <polygon points="800,220 836,278 828,280 800,234" fill="#AD4035" />
+    <rect x="796.5" y="256" width="7" height="11" rx="3.5" fill="#5D554B" />
+    <rect x="782" y="294" width="6.5" height="14" rx="3.2" fill="#5D554B" />
+    <rect x="796.75" y="294" width="6.5" height="14" rx="3.2" fill="#5D554B" />
+    <rect x="811.5" y="294" width="6.5" height="14" rx="3.2" fill="#5D554B" />
+    <rect x="791" y="352" width="18" height="36" rx="9" fill="#544D44" />
+    <rect x="794" y="356" width="12" height="32" rx="6" fill="#6F6558" />
+
+    <!-- Far-Left & Far-Right Slender Turrets -->
+    <rect x="700" y="304" width="13" height="84" fill="#F2EFE6" />
+    <rect x="713" y="304" width="11" height="84" fill="#DDD7C9" />
+    <polygon points="698,305 712,262 712,305" fill="#C95447" />
+    <polygon points="712,262 726,305 712,305" fill="#B04237" />
+    <rect x="709" y="320" width="5" height="10" rx="2.5" fill="#5D554B" />
+
+    <rect x="898" y="306" width="12" height="82" fill="#F0ECE2" />
+    <rect x="910" y="306" width="10" height="82" fill="#DAD4C6" />
+    <polygon points="896,307 909,264 909,307" fill="#C85346" />
+    <polygon points="909,264 922,307 909,307" fill="#AF4136" />
+    <rect x="906" y="322" width="4.5" height="10" rx="2.2" fill="#5D554B" />
+
+    <!-- Lower Curtain Wall & Front Courtyard Turrets -->
+    <path d="M 696,356 L 704,356 L 704,362 L 712,362 L 712,356 L 722,356 L 722,362 L 732,362 L 732,356 L 742,356 L 742,362 L 752,362 L 752,356 L 772,356 L 772,388 L 696,388 Z" fill="#EDE9DE" />
+    <path d="M 828,356 L 844,356 L 844,362 L 854,362 L 854,356 L 864,356 L 864,362 L 874,362 L 874,356 L 886,356 L 886,362 L 896,362 L 896,356 L 922,356 L 922,388 L 828,388 Z" fill="#E6E1D4" />
+    <rect x="835" y="346" width="16" height="42" fill="#F5F2EA" />
+    <polygon points="833,347 843,326 853,347" fill="#C65145" />
+    <rect x="748" y="348" width="15" height="40" fill="#F4F1E8" />
+    <polygon points="746,349 755.5,330 765,349" fill="#C44F43" />
+
+    <!-- Flanking Mini Pines -->
+    <polygon points="680,388 691,346 702,388" fill="#7D9A82" />
+    <polygon points="916,388 926,342 936,388" fill="#76937C" />
+    <polygon points="932,390 941,356 950,390" fill="#8DA88E" />
+  </g>
+
+  <!-- 8. BROAD ORGANIC CASTLE HILLTOP + WINDING PATH (no exposed box edges!) -->
+  <g filter="url(#paperDepth)">
+    <!-- Broad smooth dome sweeping gently down behind foreground meadows -->
+    <path d="M 410,585 Q 555,442 688,392 Q 748,376 802,376 Q 860,376 922,394 Q 1055,442 1200,585 L 1200,660 L 410,660 Z" fill="#B2C2A6" />
+    <!-- Organic lighter upper-hill contour flowing smoothly down behind mid-meadow -->
+    <path d="M 495,585 Q 618,452 720,400 Q 768,382 806,382 Q 852,382 898,402 Q 1002,456 1110,585 Z" fill="#C2CEB5" />
+    <!-- Winding Stone Path disappearing naturally behind the foreground hill crest -->
+    <path d="M 792,384 Q 816,406 778,426 Q 746,444 794,468 Q 832,488 796,522 Q 778,540 788,564 L 818,564 Q 808,542 826,522 Q 858,486 818,462 Q 778,440 806,424 Q 834,406 808,384 Z" fill="#EFECE2" opacity="0.92" />
+    <!-- Sculpted bushes on castle hill -->
+    <path d="M 664,424 Q 678,402 698,412 Q 712,398 730,418 Q 740,424 736,434 L 664,434 Z" fill="#9BB296" />
+    <path d="M 882,426 Q 898,404 918,414 Q 934,402 950,424 L 950,436 L 882,436 Z" fill="#95AC90" />
+  </g>
+
+  <!-- 9. RIGHT MID-GROUND FOLDED PINE GROVE -->
+  <g filter="url(#paperSoft)">
+    <polygon points="1420,545 1454,344 1454,545" fill="#6F9788" />
+    <polygon points="1454,344 1488,545 1454,545" fill="#597F72" />
+    <polygon points="1376,554 1404,390 1404,554" fill="#9FB697" />
+    <polygon points="1404,390 1432,554 1404,554" fill="#879F82" />
+    <polygon points="1348,558 1370,446 1370,558" fill="#B5C6AC" />
+    <polygon points="1370,446 1392,558 1370,558" fill="#9CAE95" />
+    <polygon points="1508,558 1532,424 1556,558" fill="#80A08E" />
+  </g>
+
+  <!-- 10. CONTINUOUS VALLEY FLOOR + WINDING STREAM (seamless organic flow!) -->
+  <!-- Full-width gentle saddle meadow hiding all upper hill bases -->
+  <g filter="url(#paperDepth)">
+    <path d="M -30,492 Q 160,456 380,494 Q 610,534 796,538 Q 985,534 1220,494 Q 1440,456 1630,486 L 1630,910 L -30,910 Z" fill="url(#valleyBase)" />
+  </g>
+
+  <!-- Winding Valley Stream emerging smoothly from valley saddle -->
+  <g filter="url(#paperSoft)">
+    <path d="M 792,538 Q 876,578 836,634 Q 796,690 704,734 Q 608,782 646,848 Q 668,886 716,915 L 502,915 Q 478,854 552,794 Q 622,736 728,690 Q 814,652 798,604 Q 788,572 758,540 Z" fill="url(#riverGrad)" />
+    <path d="M 798,582 Q 828,612 794,652 Q 756,692 686,728" fill="none" stroke="#CED9D3" stroke-width="3.5" stroke-linecap="round" opacity="0.78" />
+    <path d="M 744,696 Q 666,738 602,790 Q 560,828 574,878" fill="none" stroke="#DCE4DF" stroke-width="4.5" stroke-linecap="round" opacity="0.82" />
+  </g>
+
+  <!-- 11. OVERLAPPING ORGANIC ROLLING MEADOWS HUGGING THE STREAM BANKS -->
+  <g filter="url(#paperDepth)">
+    <!-- Mid-left rolling meadow curving cleanly into left stream bank -->
+    <path d="M -30,482 Q 112,444 268,476 Q 468,514 676,544 Q 748,554 786,584 Q 744,616 672,642 Q 495,692 -30,680 Z" fill="url(#meadowBack)" />
+    <!-- Mid-right rolling meadow curving cleanly into right stream bank -->
+    <path d="M 1630,484 Q 1472,446 1310,480 Q 1112,518 914,548 Q 852,558 830,586 Q 874,616 942,644 Q 1140,694 1630,684 Z" fill="url(#meadowBack)" />
+  </g>
+
+  <!-- Cute Paper Grass Tufts & Botanical Sprigs -->
+  <g fill="#9BB196" filter="url(#paperSoft)">
+    <path d="M 384,548 L 372,504 L 392,536 L 394,492 L 404,534 L 418,498 L 414,540 L 432,512 L 422,550 Z" />
+    <path d="M 1296,558 Q 1272,516 1252,492 Q 1284,504 1304,538 Q 1306,492 1320,468 Q 1328,504 1318,542 Q 1344,508 1368,498 Q 1346,530 1324,560 Z" fill="#9AB098" />
+    <path d="M 1244,564 Q 1236,534 1222,516 Q 1246,528 1254,556 Q 1264,526 1278,514 Q 1272,542 1262,566 Z" fill="#ADC0A8" />
+  </g>
+
+  <!-- Origami Paper Crane (Left Mid-Ground) -->
+  <ellipse class="crane-shadow" cx="158" cy="498" rx="46" ry="11" fill="#2B3831" filter="url(#softBlur)" />
+  <g class="crane-float" filter="url(#craneDrop)">
+    <polygon points="122,422 178,364 188,434" fill="#E3DEC8" />
+    <polygon points="178,364 196,422 188,434" fill="#D4CEBA" />
+    <polygon points="84,376 142,428 118,442" fill="#F2EFE6" />
+    <polygon points="118,442 184,414 202,444 148,464" fill="#F7F5EE" />
+    <polygon points="148,464 202,444 176,472" fill="#DFD9C9" />
+    <polygon points="146,438 198,396 174,474" fill="#FCFBF7" />
+    <polygon points="146,438 92,474 174,474" fill="#EEEAE0" />
+    <polygon points="184,416 218,386 212,412 198,434" fill="#F6F3EB" />
+    <polygon points="218,386 238,396 212,402" fill="#E6E1D3" />
+  </g>
+
+  <!-- Foreground Sweeping Hills framing the lower river curves -->
+  <g filter="url(#paperDepth)">
+    <!-- Mid-front left hill sweeping smoothly along the stream's bend -->
+    <path d="M -30,564 Q 128,534 294,586 Q 486,646 668,664 Q 726,670 752,684 Q 656,728 574,782 L 540,860 L -30,860 Z" fill="url(#meadowMid)" />
+    <!-- Mid-front right hill sweeping smoothly along the stream's right bend -->
+    <path d="M 1630,572 Q 1468,542 1294,592 Q 1084,644 892,664 Q 828,674 804,692 Q 748,742 706,860 L 1630,860 Z" fill="url(#meadowMid)" />
+    <!-- Softest front left hill curving organically to bottom edge -->
+    <path d="M -30,686 Q 152,650 338,708 Q 502,758 614,804 Q 542,848 524,915 L -30,915 Z" fill="url(#meadowFront)" />
+    <!-- Softest front right hill curving organically to bottom edge -->
+    <path d="M 676,915 Q 726,826 882,764 Q 1072,688 1296,710 Q 1474,728 1630,692 L 1630,915 Z" fill="url(#meadowFront)" />
+  </g>
+
+  <!-- Framing Foreground Folded Pine Trees -->
+  <g filter="url(#paperSoft)" opacity="0.9">
+    <polygon points="88,904 142,626 142,904" fill="#C4CFC0" />
+    <polygon points="142,626 196,904 142,904" fill="#B1BFA9" />
+    <polygon points="18,908 60,716 60,908" fill="#D1DACB" />
+    <polygon points="60,716 102,908 60,908" fill="#C0CCB9" />
+    <polygon points="1378,904 1426,650 1426,904" fill="#C2CEBE" />
+    <polygon points="1426,650 1474,904 1426,904" fill="#AFBBA8" />
+    <polygon points="1464,908 1502,726 1502,908" fill="#CFD8C9" />
+    <polygon points="1502,726 1540,908 1502,908" fill="#BECAB6" />
+  </g>
+
+  <!-- 12. GENTLE FOREGROUND MIST WASH INTO LIGHT BACKGROUND (#F4F2EB) -->
+  <rect x="0" y="650" width="1600" height="250" fill="url(#mistWash)" />
+</svg>

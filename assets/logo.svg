@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256">
+  <defs>
+    <clipPath id="badgeClip">
+      <rect x="13" y="13" width="102" height="102" rx="24" />
+    </clipPath>
+    <linearGradient id="logoSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BFD4CE" />
+      <stop offset="100%" stop-color="#EAECE3" />
+    </linearGradient>
+    <filter id="logoShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.6" flood-color="#1E2823" flood-opacity="0.22" />
+    </filter>
+  </defs>
+  <g clip-path="url(#badgeClip)">
+    <rect x="13" y="13" width="102" height="102" fill="url(#logoSky)" />
+    <circle cx="43" cy="36" r="9.5" fill="#EDCE6B" filter="url(#logoShadow)" />
+    <path d="M13,84 L38,54 L66,76 L100,48 L115,64 L115,115 L13,115 Z" fill="#7CA392" filter="url(#logoShadow)" />
+    <path d="M13,92 Q36,74 58,88 Q88,78 115,86 L115,115 L13,115 Z" fill="#C9836D" filter="url(#logoShadow)" />
+    <g filter="url(#logoShadow)">
+      <rect x="47" y="56" width="9" height="24" fill="#EAE5D8" />
+      <polygon points="45.5,56 51.5,43 57.5,56" fill="#C45044" />
+      <rect x="56" y="47" width="14" height="33" fill="#F6F3EB" />
+      <polygon points="54,47 63,29 72,47" fill="#C45044" />
+      <path d="M63,29 L63,23.5 L70,26 L63,28 Z" fill="#B54439" />
+      <rect x="70" y="54" width="10" height="26" fill="#EFECE2" />
+      <polygon points="68.5,54 75,41 81.5,54" fill="#C45044" />
+      <rect x="61.5" y="55" width="3" height="5.5" rx="1.5" fill="#4E4841" />
+      <rect x="50.5" y="63" width="2.5" height="4.5" rx="1.2" fill="#4E4841" />
+      <rect x="73.5" y="61" width="2.5" height="4.5" rx="1.2" fill="#4E4841" />
+    </g>
+    <path d="M13,94 Q64,74 115,96 L115,115 L13,115 Z" fill="#C2CEB7" filter="url(#logoShadow)" />
+    <path d="M13,104 Q56,92 115,106 L115,115 L13,115 Z" fill="#DCE2D2" />
+  </g>
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="none" stroke="#242D28" stroke-opacity="0.16" stroke-width="1.5" />
+</svg>

@@ -1,0 +1,57 @@
+{
+  "id": "papercraft-valley-dark",
+  "label": "Papercraft Valley",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121315",
+    "foreground": "#ECECE8",
+    "primary": "#7EB4D6",
+    "primaryForeground": "#121315",
+    "codeForeground": "#95C4E0",
+    "sidebar": "#0C0D0F",
+    "card": "#1A1C1F",
+    "homeGlow": "#7EB4D61F",
+    "border": "#FFFFFF17",
+    "cardBorder": "#FFFFFF21",
+    "link": "#95C4E0",
+    "success": "#7BC49D",
+    "warning": "#E8C468",
+    "error": "#EB7B70",
+    "sidebarStrong": "#08090A",
+    "cardStrong": "#222429",
+    "borderStrong": "#FFFFFF2E",
+    "cardBorderStrong": "#FFFFFF3B"
+  },
+  "syntax": {
+    "comment": "#848992",
+    "punctuation": "#8E949E",
+    "property": "#B5C4D1",
+    "deleted": "#EB7B70",
+    "inserted": "#7BC49D",
+    "tag": "#7EB4D6",
+    "constant": "#E8C468",
+    "number": "#E8C468",
+    "string": "#8AC4A4",
+    "attrName": "#A8C9DF",
+    "builtin": "#7FC2C9",
+    "operator": "#9DA3AD",
+    "variable": "#ECECE8",
+    "attrValue": "#8AC4A4",
+    "keyword": "#7EB4D6",
+    "function": "#95C4E0",
+    "className": "#C4B5E3",
+    "regex": "#E8C468"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
