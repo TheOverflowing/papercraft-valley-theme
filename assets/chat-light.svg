@@ -16,75 +16,94 @@
       }
     ]]></style>
 
-    <!-- Soft serene morning sky-mist wash at top -->
-    <radialGradient id="chatTopGlowL" cx="0.5" cy="0" r="0.58">
+    <radialGradient id="chatTopGlow" cx="0.5" cy="0" r="0.58">
       <stop offset="0%" stop-color="#9AC0BA" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#B8D2CC" stop-opacity="0.08" />
+      <stop offset="48%" stop-color="#9AC0BA" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#F4F2EB" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Delicate muted celadon & warm cotton-paper mountain silhouettes -->
-    <linearGradient id="chatMtnBackL" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CBD8CE" />
+    <linearGradient id="chatMtnBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9D7CD" />
       <stop offset="100%" stop-color="#E4E8DF" />
     </linearGradient>
-    <linearGradient id="chatMtnMidL" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#DBE3D6" />
+    <linearGradient id="chatMtnMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DAE2D5" />
       <stop offset="100%" stop-color="#ECECE3" />
     </linearGradient>
-    <linearGradient id="chatHillFrontL" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="chatHillFront" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#E8EAE0" />
       <stop offset="100%" stop-color="#F4F2EB" />
     </linearGradient>
-    <linearGradient id="chatBottomFadeL" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="chatBottomFade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#F4F2EB" stop-opacity="0" />
-      <stop offset="100%" stop-color="#F4F2EB" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#F4F2EB" stop-opacity="0.62" />
     </linearGradient>
 
-    <filter id="chatPaperShadowL" x="-10%" y="-15%" width="120%" height="135%">
-      <feDropShadow dx="0" dy="-2" stdDeviation="5" flood-color="#2B3D35" flood-opacity="0.09" />
+    <filter id="chatPaperShadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="-2.5" stdDeviation="5.5" flood-color="#24332C" flood-opacity="0.09" />
+    </filter>
+    <filter id="chatPaperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" seed="7" result="n" />
+      <feColorMatrix type="saturate" values="0" in="n" />
     </filter>
   </defs>
 
-  <!-- Base warm cotton-paper canvas -->
   <rect width="1600" height="1000" fill="#F4F2EB" />
+  <rect width="1600" height="520" fill="url(#chatTopGlow)" />
 
-  <!-- Top Serene Morning Mist Wash -->
-  <rect width="1600" height="500" fill="url(#chatTopGlowL)" />
 
-  <!-- Whisper-soft Ivory Cloud Wisps near Top Flanks -->
-  <g class="cw-l" opacity="0.68">
-    <path d="M 110,124 Q 140,98 182,104 Q 214,76 264,88 Q 298,84 322,110 Q 348,112 362,124 Z" fill="#FAF8F2" />
+  <g class="cw-l" opacity="0.70">
+    <path d="M 108,126 Q 138,98 182,104 Q 214,74 266,86 Q 300,82 324,110 Q 350,112 364,126 Z" fill="#FAF8F2" />
   </g>
-  <g class="cw-r" opacity="0.64">
-    <path d="M 1210,136 Q 1244,108 1288,114 Q 1326,82 1384,96 Q 1420,92 1446,118 Q 1474,120 1488,136 Z" fill="#FAF8F2" />
+  <g class="cw-r" opacity="0.70">
+    <path d="M 1208,136 Q 1242,106 1288,112 Q 1326,80 1386,94 Q 1422,90 1448,118 Q 1476,120 1490,136 Z" fill="#FAF8F2" />
   </g>
 
-  <!-- Bottom Distant Folded Papercraft Mountain Silhouettes -->
-  <g filter="url(#chatPaperShadowL)" opacity="0.82">
-    <path d="M -40,920 L 185,738 L 415,872 L 580,930 L 580,1020 L -40,1020 Z" fill="url(#chatMtnBackL)" />
-    <path d="M -40,920 L 185,738 L 154,870 L -40,955 Z" fill="#DAE4DA" opacity="0.68" />
+  <g filter="url(#chatPaperShadow)" opacity="0.88">
+    <path d="M -40,920 Q 70,842 185,734 L 308,828 L 430,874 L 590,934 L 590,1020 L -40,1020 Z" fill="url(#chatMtnBack)" />
+    <path d="M -40,920 Q 70,842 185,734 L 154,874 L -40,958 Z" fill="#D9E4DA" opacity="0.62" />
 
-    <path d="M 1010,930 L 1225,856 L 1405,720 L 1640,895 L 1640,1020 L 1010,1020 Z" fill="url(#chatMtnBackL)" />
-    <path d="M 1225,856 L 1405,720 L 1372,866 L 1140,948 Z" fill="#D8E3D9" opacity="0.65" />
+    <path d="M 1005,934 L 1178,864 L 1280,820 L 1406,718 L 1524,812 L 1640,896 L 1640,1020 L 1005,1020 Z" fill="url(#chatMtnBack)" />
+    <path d="M 1178,864 L 1280,820 L 1406,718 L 1372,870 L 1135,950 Z" fill="#D9E4DA" opacity="0.58" />
   </g>
 
-  <!-- Mid-range Distant Valley Ridges -->
-  <g filter="url(#chatPaperShadowL)" opacity="0.88">
-    <path d="M -40,868 Q 140,824 328,874 Q 485,914 645,876 Q 795,844 955,882 Q 1125,918 1288,864 Q 1460,812 1640,858 L 1640,1020 L -40,1020 Z" fill="url(#chatMtnMidL)" />
-    <g fill="#BCCAB9" opacity="0.72">
-      <polygon points="104,904 114,846 124,904" />
-      <polygon points="128,908 136,862 144,908" />
-      <polygon points="1456,896 1466,834 1476,896" />
-      <polygon points="1480,900 1488,852 1496,900" />
+  <g filter="url(#chatPaperShadow)" opacity="0.92">
+    <path d="M -40,868 Q 140,824 328,874 Q 485,914 645,876 Q 795,844 955,882 Q 1125,918 1288,864 Q 1460,812 1640,858 L 1640,1020 L -40,1020 Z" fill="url(#chatMtnMid)" />
+    <path d="M -40,868 Q 140,824 328,874 Q 485,914 645,876 Q 795,844 955,882 Q 1125,918 1288,864 Q 1460,812 1640,858" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.42" />
+    <g opacity="0.78">
+      <polygon points="99.0,916.0 110.0,882.0 110.0,916.0" fill="#B8C7B5" />
+      <polygon points="110.0,882.0 121.0,916.0 110.0,916.0" fill="#A1B39E" />
+      <polygon points="103.0,900.5 117.0,900.5 115.9,895.5 104.1,895.5" fill="#24332C" opacity="0.10" />
+      <polygon points="101.6,897.0 110.0,864.3 110.0,897.0" fill="#B8C7B5" />
+      <polygon points="110.0,864.3 118.4,897.0 110.0,897.0" fill="#A1B39E" />
+      <polygon points="105.2,881.4 114.8,881.4 114.0,876.4 106.0,876.4" fill="#24332C" opacity="0.10" />
+      <polygon points="104.3,877.9 110.0,848.0 110.0,877.9" fill="#B8C7B5" />
+      <polygon points="110.0,848.0 115.7,877.9 110.0,877.9" fill="#A1B39E" />
+    <polygon points="130.0,922.0 138.0,890.8 138.0,922.0" fill="#B8C7B5" />
+      <polygon points="138.0,890.8 146.0,922.0 138.0,922.0" fill="#A1B39E" />
+      <polygon points="133.7,906.3 142.3,906.3 141.6,901.3 134.4,901.3" fill="#24332C" opacity="0.08" />
+      <polygon points="132.9,902.8 138.0,874.0 138.0,902.8" fill="#B8C7B5" />
+      <polygon points="138.0,874.0 143.1,902.8 138.0,902.8" fill="#A1B39E" />
+    <polygon points="1454.0,910.0 1466.0,874.0 1466.0,910.0" fill="#B8C7B5" />
+      <polygon points="1466.0,874.0 1478.0,910.0 1466.0,910.0" fill="#A1B39E" />
+      <polygon points="1458.3,893.3 1473.7,893.3 1472.4,888.3 1459.6,888.3" fill="#24332C" opacity="0.10" />
+      <polygon points="1456.9,889.8 1466.0,855.3 1466.0,889.8" fill="#B8C7B5" />
+      <polygon points="1466.0,855.3 1475.1,889.8 1466.0,889.8" fill="#A1B39E" />
+      <polygon points="1460.8,873.2 1471.2,873.2 1470.4,868.2 1461.6,868.2" fill="#24332C" opacity="0.10" />
+      <polygon points="1459.8,869.7 1466.0,838.0 1466.0,869.7" fill="#B8C7B5" />
+      <polygon points="1466.0,838.0 1472.2,869.7 1466.0,869.7" fill="#A1B39E" />
+    <polygon points="1487.0,918.0 1496.0,884.2 1496.0,918.0" fill="#B8C7B5" />
+      <polygon points="1496.0,884.2 1505.0,918.0 1496.0,918.0" fill="#A1B39E" />
+      <polygon points="1491.2,900.7 1500.8,900.7 1500.0,895.7 1492.0,895.7" fill="#24332C" opacity="0.08" />
+      <polygon points="1490.2,897.2 1496.0,866.0 1496.0,897.2" fill="#B8C7B5" />
+      <polygon points="1496.0,866.0 1501.8,897.2 1496.0,897.2" fill="#A1B39E" />
     </g>
   </g>
 
-  <!-- Softest Foreground Mist Hillock Layer -->
-  <g filter="url(#chatPaperShadowL)">
-    <path d="M -40,928 Q 220,886 520,926 Q 800,956 1090,920 Q 1380,884 1640,922 L 1640,1020 L -40,1020 Z" fill="url(#chatHillFrontL)" />
+  <g filter="url(#chatPaperShadow)">
+    <path d="M -40,928 Q 220,886 520,926 Q 800,956 1090,920 Q 1380,884 1640,922 L 1640,1020 L -40,1020 Z" fill="url(#chatHillFront)" />
   </g>
 
-  <!-- Gentle Bottom Veil -->
-  <rect x="0" y="880" width="1600" height="120" fill="url(#chatBottomFadeL)" />
+  <rect x="0" y="885" width="1600" height="115" fill="url(#chatBottomFade)" />
+  <rect width="1600" height="1000" filter="url(#chatPaperGrain)" opacity="0.026" />
 </svg>
